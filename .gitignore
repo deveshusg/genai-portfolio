@@ -1,0 +1,25 @@
+# Secrets
+.env
+.streamlit/secrets.toml
+**/.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Data and generated files
+*.pdf
+projects/02-annual-report-rag/eval/results.csv
+projects/04-llm-chatbot-with-memory/data/
+projects/05-lora-fine-tuning/qwen_marketing_lora/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

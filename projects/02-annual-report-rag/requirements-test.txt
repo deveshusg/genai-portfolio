@@ -1,0 +1,4 @@
+# Light install for CI: the tests fake the embedding model and the LLM.
+numpy==2.5.5
+faiss-cpu==1.16.1
+pytest==9.2.0

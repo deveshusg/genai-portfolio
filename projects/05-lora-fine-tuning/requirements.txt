@@ -1,0 +1,9 @@
+# peft is the version recorded in the notebook run. Kaggle supplied the rest;
+# these lower bounds match the APIs the notebook uses.
+peft==0.18.1
+transformers>=4.56
+datasets>=3.0
+accelerate>=1.0
+torch>=2.4
+pandas>=2.2
+sentencepiece>=0.2
